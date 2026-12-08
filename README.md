@@ -1,21 +1,23 @@
 <p align="center"><img src="art/oyen-poni-peek.webp" width="260" alt="Oyen peeking over a playing island"></p>
 
-<h1 align="center">0 downloads</h1>
+<h1 align="center">1 download</h1>
 
-<p align="center">of Oyenza Studio for Windows, from GitHub<br>Last 7 days: <b>0</b> · <b>0</b> stars on GitHub</p>
+<p align="center">of Oyenza Studio for Windows, from GitHub since 8 Dec 2026<br>Latest release, rustza: <b>1</b> · Last 7 days: <b>1</b> · <b>0</b> stars on GitHub</p>
 
-<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: "></p>
+<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: rustza 1"></p>
 
 ## Per release
 
-| Release | Published |  | Total |
-| --- | --- |  | --: |
-| **All releases** | |  | **0** |
+| Release | Published | Versioned installer | Total |
+| --- | --- | --: | --: |
+| [rustza](https://github.com/nesia26/rustza/releases/tag/rustza) | 8 Dec 2026 | 1 | 1 |
+| **All releases** | | **1** | **1** |
 
 ## Per day
 
 | Day | Downloads |
 | --- | --: |
+| Today | 1 |
 
 ## On GitHub
 
@@ -28,8 +30,9 @@
 - GitHub updates its counters every few minutes, so for a while a counter may not show a CI download that is already taken off. Each file's number keeps its highest reading, so numbers only go up.
 - Still in the numbers: our own check of each new release (one download through the Download button) and any bots. GitHub can't tell those apart.
 - Oyenza Studio itself sends nothing: no accounts, no tracking. These are GitHub's download counters, read every hour.
+- GitHub keeps no dates for downloads, so everything before the first reading counts on 8 Dec 2026.
 - Page views and clones need a `METRICS_TOKEN` repository secret: a fine-grained token for this repository with Administration: Read-only. GitHub keeps them for 14 days only.
 
 </details>
 
-<sub>Updated 8 Dec 2026, 03:06 UTC by [Download stats](https://github.com/nesia26/rustza/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
+<sub>Updated 8 Dec 2026, 14:55 UTC by [Download stats](https://github.com/nesia26/rustza/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>

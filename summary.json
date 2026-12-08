@@ -1,15 +1,34 @@
 {
   "repo": "nesia26/rustza",
-  "checked_at": "2026-12-08T03:06:45Z",
-  "since": null,
-  "downloads": 0,
-  "github_count": 0,
+  "checked_at": "2026-12-08T14:55:43Z",
+  "since": "2026-12-08",
+  "downloads": 1,
+  "github_count": 1,
   "ci_count": 0,
-  "last_7_days": 0,
-  "latest": null,
+  "last_7_days": 1,
+  "latest": {
+    "release": "rustza",
+    "downloads": 1
+  },
   "stars": 0,
   "forks": 0,
   "watchers": 0,
-  "releases": [],
-  "days": []
+  "releases": [
+    {
+      "release": "rustza",
+      "published": "2026-12-08T03:15:31Z",
+      "downloads": 1,
+      "github_count": 1,
+      "ci_count": 0,
+      "files": {
+        "rustza.exe": 1
+      }
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-08",
+      "downloads": 1
+    }
+  ]
 }
