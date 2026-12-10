@@ -1,11 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="120" viewBox="0 0 820 120" role="img" aria-labelledby="title">
-<title id="title">Oyenza Studio downloads per release</title>
-<rect width="820" height="120" rx="16" fill="#FFF1DE"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="378" viewBox="0 0 820 378" role="img" aria-labelledby="title">
+<title id="title">Oyenza Studio downloads per release and per day</title>
+<rect width="820" height="378" rx="16" fill="#FFF1DE"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif">
 <path d="M86.5,68.0L86.5,96.0" stroke="#D8BF9C" stroke-width="1"/>
+<path d="M46.0,182.5L792.0,182.5" stroke="#EAD7BC" stroke-width="1"/>
+<path d="M46.0,332.5L792.0,332.5" stroke="#D8BF9C" stroke-width="1"/>
 <path d="M87.0,75.0H769.0A4.0,4.0 0 0 1 773.0,79.0V89.0A4.0,4.0 0 0 1 769.0,93.0H87.0Z" fill="#D9661C"/>
+<path d="M158.3,332.0V186.0A4.0,4.0 0 0 1 162.3,182.0H178.3A4.0,4.0 0 0 1 182.3,186.0V332.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="77.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">rustza</text>
 <text x="781.0" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">1</text>
+<text x="28.0" y="144.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
+<text x="667.7" y="325.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
+<text x="170.3" y="175.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">1</text>
+<text x="36.0" y="336.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
+<text x="36.0" y="186.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">1</text>
+<text x="667.7" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">10 Dec</text>
 </g>
 </svg>
