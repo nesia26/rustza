@@ -4,7 +4,7 @@
 
 <p align="center">of Oyenza Studio for Windows, from GitHub since 8 Dec 2026<br>Latest release, rustza: <b>1</b> · Last 7 days: <b>0</b> · <b>0</b> stars on GitHub</p>
 
-<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: rustza 1; and per day, for the last 12 days"></p>
+<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: rustza 1; and per day, for the last 13 days"></p>
 
 ## Per release
 
@@ -18,6 +18,7 @@
 | Day | Downloads |
 | --- | --: |
 | Today | 0 |
+| 19 Dec 2026 | 0 |
 | 18 Dec 2026 | 0 |
 | 17 Dec 2026 | 0 |
 | 16 Dec 2026 | 0 |
@@ -46,4 +47,4 @@
 
 </details>
 
-<sub>Updated 19 Dec 2026, 02:41 UTC by [Download stats](https://github.com/nesia26/rustza/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
+<sub>Updated 20 Dec 2026, 01:27 UTC by [Download stats](https://github.com/nesia26/rustza/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
