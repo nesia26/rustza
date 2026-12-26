@@ -6,17 +6,17 @@
 <path d="M46.0,182.5L792.0,182.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M46.0,332.5L792.0,332.5" stroke="#D8BF9C" stroke-width="1"/>
 <path d="M87.0,75.0H769.0A4.0,4.0 0 0 1 773.0,79.0V89.0A4.0,4.0 0 0 1 769.0,93.0H87.0Z" fill="#D9661C"/>
-<path d="M54.7,332.0V186.0A4.0,4.0 0 0 1 58.7,182.0H74.7A4.0,4.0 0 0 1 78.7,186.0V332.0Z" fill="#D9661C"/>
+<path d="M53.9,332.0V186.0A4.0,4.0 0 0 1 57.9,182.0H73.4A4.0,4.0 0 0 1 77.4,186.0V332.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="77.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">rustza</text>
 <text x="781.0" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">1</text>
 <text x="28.0" y="144.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
-<text x="771.3" y="325.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
-<text x="66.7" y="175.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">1</text>
+<text x="772.4" y="325.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
+<text x="65.6" y="175.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">1</text>
 <text x="36.0" y="336.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <text x="36.0" y="186.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">1</text>
-<text x="771.3" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">25 Dec</text>
-<text x="481.2" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">18 Dec</text>
-<text x="191.1" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">11 Dec</text>
+<text x="772.4" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">26 Dec</text>
+<text x="497.5" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">19 Dec</text>
+<text x="222.7" y="352.0" font-size="12" fill="#7A6450" text-anchor="middle">12 Dec</text>
 </g>
 </svg>
