@@ -1,6 +1,6 @@
 {
   "repo": "nesia26/rustza",
-  "checked_at": "2027-01-01T02:09:44Z",
+  "checked_at": "2027-01-02T00:13:05Z",
   "since": "2026-12-08",
   "downloads": 1,
   "github_count": 1,
@@ -124,6 +124,10 @@
     },
     {
       "date": "2027-01-01",
+      "downloads": 0
+    },
+    {
+      "date": "2027-01-02",
       "downloads": 0
     }
   ]
